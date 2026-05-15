@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Outfit', system-ui, sans-serif;
+  --color-brand-400: #7dd3fc;
+  --color-brand-500: #38bdf8;
+  --color-brand-600: #0ea5e9;
+  --color-glass-border: rgba(255, 255, 255, 0.18);
+  --color-glass-surface: rgba(255, 255, 255, 0.08);
+  --color-glass-highlight: rgba(255, 255, 255, 0.12);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-display);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  background-color: #020617;
+  color: #f1f5f9;
+}
+
+.glass-panel {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--color-glass-border);
+  box-shadow:
+    0 8px 32px rgba(2, 6, 23, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.glass-input {
+  background: rgba(15, 23, 42, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #f8fafc;
+}
+
+.glass-input::placeholder {
+  color: rgba(148, 163, 184, 0.9);
+}
+
+.glass-input:focus {
+  outline: none;
+  border-color: rgba(56, 189, 248, 0.55);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.2);
+}
+
+.mesh-bg {
+  background-color: #020617;
+  background-image:
+    radial-gradient(ellipse 80% 55% at 15% 10%, rgba(14, 165, 233, 0.35), transparent),
+    radial-gradient(ellipse 60% 45% at 85% 0%, rgba(99, 102, 241, 0.28), transparent),
+    radial-gradient(ellipse 70% 60% at 50% 100%, rgba(236, 72, 153, 0.15), transparent);
+}
